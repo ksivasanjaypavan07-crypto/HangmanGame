@@ -27,3 +27,12 @@ How to Run
    "python hangman.py"
 4. Start guessing the hidden word!
 
+Project Structure
+CodeAlpha_HangmanGame/
+│
+├── hangman.py
+└── README.md
+
+
+Internship
+Developed as part of the CodeAlpha Python Programming Internship.
