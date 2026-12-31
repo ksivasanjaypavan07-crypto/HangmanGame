@@ -27,4 +27,3 @@ How to Run
    "python hangman.py"
 4. Start guessing the hidden word!
 
-Goal: Practice Python fundamentals through a fun and interactive mini-project.
