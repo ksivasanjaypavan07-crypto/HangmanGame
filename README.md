@@ -38,4 +38,8 @@ CodeAlpha_HangmanGame/
 
 
 Internship
+
+
+
+
 Developed as part of the CodeAlpha Python Programming Internship.
