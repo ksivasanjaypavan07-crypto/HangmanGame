@@ -28,6 +28,9 @@ How to Run
 4. Start guessing the hidden word!
 
 Project Structure
+
+
+
 CodeAlpha_HangmanGame/
 │
 ├── hangman.py
